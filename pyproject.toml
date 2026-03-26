@@ -1,0 +1,19 @@
+[project]
+name = "namecheck"
+version = "0.1.0"
+description = "Check project name availability across domains, GitHub, registries, and SEO"
+requires-python = ">=3.10"
+dependencies = [
+    "httpx[http2]",
+    "rich",
+    "python-whois",
+    "beautifulsoup4",
+    "lxml",
+]
+
+[project.scripts]
+namecheck = "namecheck.cli:main"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
